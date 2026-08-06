@@ -1,4 +1,4 @@
 interface:
   display_name: "小红书批量笔记制作助手"
   short_description: "批量制作小红书图文笔记并按授权流程整理发布"
-  default_prompt: "使用 $xhs-batch-publisher 批量制作这组资料的小红书图文笔记。"
+  default_prompt: "使用 $yf-xhs-batch-publisher 批量制作这组资料的小红书图文笔记。"

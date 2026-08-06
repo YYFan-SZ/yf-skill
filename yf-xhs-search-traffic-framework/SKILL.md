@@ -1,5 +1,5 @@
 ---
-name: xhs-search-traffic-framework
+name: yf-xhs-search-traffic-framework
 description: 生成小红书搜索流量方案、关键词库、9位埋词方案、内容矩阵和可直接使用的笔记文案。用户提到小红书搜索流量、关键词布局、埋词、内容矩阵、笔记标题正文、封面文案、评论区承接或私信承接时使用。只输出策略与文字，不登录账号、不发布内容、不自动评论、不自动私信。
 ---
 

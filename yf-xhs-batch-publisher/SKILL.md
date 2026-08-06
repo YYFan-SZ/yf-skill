@@ -1,5 +1,5 @@
 ---
-name: xhs-batch-publisher
+name: yf-xhs-batch-publisher
 description: Create a complete Xiaohongshu post package from a Chinese middle-school or high-school entrance-exam folder and write it to Feishu Base. Use when users ask to turn regional 中考或高考真题 Word files (原卷版、解析版) into source-faithful image pages, generate a minimalist Image2 cover, create SEO copy, or upload/replace the package in Feishu Base.
 ---
 
