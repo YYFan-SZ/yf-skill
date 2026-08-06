@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书搜索流量方案助手"
+  short_description: "生成小红书搜索流量方案、内容矩阵和笔记文案"
+  default_prompt: "请围绕我的产品或主题，生成关键词库、9位埋词方案、内容矩阵和可直接使用的小红书文案。"

@@ -1,0 +1,25 @@
+# Local secrets and authorization artifacts
+.env
+.env.*
+**/*token*
+**/*cookie*
+**/*secret*
+**/*credential*
+**/*auth*
+**/*qr*.png
+
+# Local runtime and generated output
+__pycache__/
+*.py[cod]
+reports/
+outputs/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# Local Codex/Git metadata accidentally copied into a skill folder
+.codex/
+.agents/
+.git/
+
