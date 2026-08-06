@@ -7,8 +7,9 @@
 | Skill | 用途 | 适合场景 |
 |---|---|---|
 | [`xhs-search-traffic-framework`](./xhs-search-traffic-framework/) | 小红书搜索流量方案、关键词布局、内容矩阵和笔记文案 | 搜索流量规划、SEO文案、内容矩阵 |
+| [`xhs-batch-publisher`](./xhs-batch-publisher/) | 批量整理资料并制作小红书图文笔记发布包 | 批量制作图文笔记、封面、内容页和发布文案 |
 
-后续会继续收录与具体业务无关、可复用的通用 Skill。
+后续会继续收录可复用的通用 Skill，并逐步扩展批量发布器对不同资料类型的支持。
 
 ## 目录规则
 
